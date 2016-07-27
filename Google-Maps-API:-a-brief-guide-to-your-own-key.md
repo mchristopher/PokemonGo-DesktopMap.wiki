@@ -5,7 +5,7 @@ Step 2] Select "Create new project" and click "continue". This may take a while,
 <p>
 <img src="https://i.imgur.com/WoGBZjH.png">
 </p>
-Step 3] Now enter an fancy name, and click create.
+Step 3] Now enter an fancy name, and click create. Leave the second referrers text box blank.
 <p>
 <img src="https://i.imgur.com/Oc10qJ9.png">
 </p>
