@@ -26,5 +26,5 @@ Once you are logged in you can activate the Options menu in the top left corner 
 * Map Style: You can change how the map look.
 
 Other options on the map:
-Click on a Pokemon to get an information window.
-*** Clicking on the Exclude link will add that Pokemon to the Hide list.  Clicking on the Notify link will add that Pokemon to the Notify list.
+* Click on a Pokemon to get an information window.
+* *** Clicking on the Exclude link will add that Pokemon to the Hide list.  Clicking on the Notify link will add that Pokemon to the Notify list.
