@@ -23,7 +23,7 @@ Once you are logged in you can activate the Options menu in the top left corner 
 * Icon Size: How big the icons are to show Pokemons.
 * Hide Pokemon: If you want to hide a specific Pokemon find it in the list and click on it.***
 * Notify of Pokemon: This will show a small window in the bottom right of the map when a specified Pokemon appears on the map.  You can also activate the sound option below that.***
-* Map Style: You can change how the map look.
+* Map Style: You can change how the map looks.
 
 Other options on the map:
 * Click on a Pokemon to get an information window.
