@@ -8,3 +8,4 @@ Before submitting an issue please make sure you have and provide the following i
 More Help:
 * FAQ: https://github.com/mchristopher/PokemonGo-DesktopMap/wiki/FAQ
 * Options: https://github.com/mchristopher/PokemonGo-DesktopMap/wiki/PokemonGo-DesktopMap-Options
+* Google Maps API: https://github.com/mchristopher/PokemonGo-DesktopMap/wiki/Google-Maps-API:-a-brief-guide-to-your-own-key
