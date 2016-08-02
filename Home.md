@@ -6,4 +6,5 @@ Before submitting an issue please make sure you have and provide the following i
 * What login are you using (Google or PTC).  _It has been reported that Google login scans stop after 30 minutes._
 
 More Help:
-https://github.com/mchristopher/PokemonGo-DesktopMap/wiki/PokemonGo-DesktopMap-Options
+* FAQ: https://github.com/mchristopher/PokemonGo-DesktopMap/wiki/FAQ
+* Options: https://github.com/mchristopher/PokemonGo-DesktopMap/wiki/PokemonGo-DesktopMap-Options
