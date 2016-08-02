@@ -3,7 +3,7 @@ Welcome to the PokemonGo-DesktopMap wiki!
 Before submitting an issue please make sure you have and provide the following information:
 * Operating System (Windows 10, Windows 7, Mac OSx, Linux, etc.).
 * Type of computer (laptop or desktop) in case it matters.
-* What login are you using (Google or PTC).
+* What login are you using (Google or PTC).  _It has been reported that Google login scans stop after 30 minutes._
 
 Options you can control in the DesktopMap on the Startup window:
 * Saved login information for PTC.
