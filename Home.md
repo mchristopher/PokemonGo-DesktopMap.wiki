@@ -28,3 +28,5 @@ Once you are logged in you can activate the Options menu in the top left corner 
 Other options on the map:
 * Click on a Pokemon to get an information window.
 * *** Clicking on the Exclude link will add that Pokemon to the Hide list.  Clicking on the Notify link will add that Pokemon to the Notify list.
+
+When you click on the MOBILE button in the top right it will give you the option to share your map.  Click Toggle Sharing to be provided with a link to a ngrok.io website.  _This link changes every time you Toggle Share on/off or restart the application._  Click Toggle Sharing to turn sharing off for the current map.
