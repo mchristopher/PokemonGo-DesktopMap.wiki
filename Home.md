@@ -21,7 +21,10 @@ Makers:
 * Scanned Locations: This will show you the scanning circles are the wrap around your marker.
 * Icons: Show the icons in high resolution or normal.
 * Icon Size: How big the icons are to show Pokemons.
-* Hide Pokemon: If you want to hide a specific Pokemon find it in the list and click on it.******
-* Notify of Pokemon: This will show a small window in the bottom right of the map when a specified Pokemon appears on the map.  You can also activate the sound option below that.******
+* Hide Pokemon: If you want to hide a specific Pokemon find it in the list and click on it.***
+* Notify of Pokemon: This will show a small window in the bottom right of the map when a specified Pokemon appears on the map.  You can also activate the sound option below that.***
 * Map Style: You can change how the map look.
-****** If you can find a Pokemon on the map that you want to hide, click on the Pokemon to get the information window to pop up and stay open.  Then click on the Exclude link.  You can also click on Notify for ones you want to be notified about.
+
+Other options on the map:
+Click on a Pokemon to get an information window.
+*** Clicking on the Exclude link will add that Pokemon to the Hide list.  Clicking on the Notify link will add that Pokemon to the Notify list.
