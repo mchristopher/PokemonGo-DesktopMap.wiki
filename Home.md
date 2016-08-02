@@ -1,4 +1,5 @@
-Welcome to the PokemonGo-DesktopMap wiki!
+The PokemonGo-DesktopMap Wiki
+---
 
 Before submitting an issue please be sure to provide the following:
 - Operating System (Windows 10, Windows 7, Mac OSx, Linux, etc.).
