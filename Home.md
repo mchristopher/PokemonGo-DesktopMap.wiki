@@ -18,7 +18,7 @@ Once you are logged in you can activate the Options menu in the top left corner 
 * Pokemon: This will turn on or off the icons for Pokemon in your scanning radius.
 * Gyms: This will turn on or off the Gyms in your scanning radius.
 * Pokestops: This will turn on or off the PokeStops in your scanning radius.
-* Scanned Locations: This will show you the scanning circles are the wrap around your marker.
+* Scanned Locations: This will show you the scanning circles as they wrap around your marker.
 * Icons: Show the icons in high resolution or normal.
 * Icon Size: How big the icons are to show Pokemons.
 * Hide Pokemon: If you want to hide a specific Pokemon find it in the list and click on it.***
