@@ -3,6 +3,15 @@ Frequently Asked Questions
 Please check here before submitting a new Issue.
 (I am working on updating this with all the Frequently Asked Questions, since the issues are getting difficult to manage.)
 
+##### Google Maps has an error loading
+If you are getting an error saying "This page didn't load Google Maps correctly. See the JavaScript console for technical details" you likely need to enable the API:
+
+1. Visit the [Google Developer Console](https://console.developer.google.com).
+2. On the left, click Library, then select Google Maps JavaScript API.
+3. At the top of the page, click the "ENABLE" link.
+
+Restart the app and you should now see Google Maps data.
+
 ##### Stops Scanning after X time
 If you are using a Google Login, the Request token will expire after 30 minutes or so.  
 This happens since PGO-Map will not keep the request alive at this time.  
