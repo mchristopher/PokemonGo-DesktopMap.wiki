@@ -4,6 +4,7 @@ Options you can control in the DesktopMap on the Startup window:
 * Config Options (two open text fields).  This is the starting Latitude and Longitude of the marker when you start the DesktopMap.  You can go to http://maps.google.com and put a marker on the map in the middle of any intersection and it will show the coordinates near the bottom of the screen.  Type those into the Config Options boxes.
 Or, you can type in an address and click on the Locate button to auto populate the lat/long boxes.
 * Scanning Options.  This shows how wide to make your search.  7 is good and it is about 1 mile across.
+* Server Mode. This will cause PokemonGo DesktopMap to always serve its web content on port 8000. I'm unaware of a way in the compiled releases to change this port number if you have a conflict.
 
 Once you are logged in you can activate the Options menu in the top left corner of the window.
 * Change Your Location: Only active if Follow location is OFF.  Type in an address to go directly there.
