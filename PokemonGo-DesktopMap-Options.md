@@ -8,7 +8,7 @@ Or, you can type in an address and click on the Locate button to auto populate t
 
 Once you are logged in you can activate the Options menu in the top left corner of the window.
 * Change Your Location: Only active if Follow location is OFF.  Type in an address to go directly there.
-* Follow location: ? I don't know.  ON/OFF - You can drag the marker on the map.
+* Follow location: When ON, location services will be used by the client you are viewing the map with to keep the center of the scanned area in sync with your current position. Note that this **does** work if you are viewing the map remotely through your smart phone, etc. When OFF You can drag the marker on the map to set the center of the scan area, or type your current location manually using "Change Your Location" above.
 * Pokemon: This will turn on or off the icons for Pokemon in your scanning radius.
 * Gyms: This will turn on or off the Gyms in your scanning radius.
 * Pokestops: This will turn on or off the PokeStops in your scanning radius.
