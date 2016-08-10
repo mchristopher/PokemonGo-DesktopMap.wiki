@@ -31,7 +31,7 @@ You have been banned! Yes this is a possible reason. If your account was banned 
 Your Anti-Virus is wrong! Yes thats right, it's wrong! Check the file here: [VirusTotal](https://www.virustotal.com/en/file/455fdb254ce8e4bf83991ae22b37e11c9e4c33df0941ab9c7f31863abebc21cf/analysis/1470150482/)  
 Anti-Virus Programs scan files for specific 'strings' and if they match one of the potentially bad ones your anti-virus will flag it as a "Potential" threat. For an unexperienced user this will make you panic and uninstall the program and run scans like the paranoid person you are, but fear not. The File is currently being reported as a False-Positive, which occurs occasionally in sensitive scans. If you don't want to take my word for it, here is a reputable Anti-Virus site that  has scanned our file for you, most likely using an Anti-Virus program you use as well.
 
-##### Search step 1 map parsing failed, retyring request in X seconds
+##### Receiving Error (on Developer Tools): "Search step 1 map parsing failed, retyring request in X seconds"
 Starting on the afternoon of August 8, it appears Niantic made a change on their end that returns a non compatible API response if the account you're using has not yet caught it's "starter" Pokemon.
 
 After creating a new PTC account for use with this project (even if this is an account you have been scanning with for a while), make sure to sign into this account via Pokemon GO, agree to the ToS, and then catch your first Pokemon. Scanning via this project will then resume as normal.
