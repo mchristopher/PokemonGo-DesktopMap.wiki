@@ -28,7 +28,7 @@ PGO Servers are Unstable or down, This has not occurred much recently.
 You have been banned! Yes this is a possible reason. If your account was banned during a scan the Application will soon switch to Outage, if you try to logout and login in your account will not be able to.  
 
 ##### My Anti-Virus says this is a Virus
-Your Anti-Virus is wrong! Yes thats right, it's wrong! Check the file here: [VirusTotal](https://www.virustotal.com/en/file/455fdb254ce8e4bf83991ae22b37e11c9e4c33df0941ab9c7f31863abebc21cf/analysis/1470150482/)  
+Your Anti-Virus is wrong! Yes thats right, it's wrong! Check the file here: [VirusTotal Result for v0.2.1](https://www.virustotal.com/en/file/e86f74441674f22c562a70f9ba059883368eea7393f7104b157d000a603f31e3/analysis/)  
 Anti-Virus Programs scan files for specific 'strings' and if they match one of the potentially bad ones your anti-virus will flag it as a "Potential" threat. For an unexperienced user this will make you panic and uninstall the program and run scans like the paranoid person you are, but fear not. The File is currently being reported as a False-Positive, which occurs occasionally in sensitive scans. If you don't want to take my word for it, here is a reputable Anti-Virus site that  has scanned our file for you, most likely using an Anti-Virus program you use as well.
 
 ##### Receiving Error (on Developer Tools): "Search step 1 map parsing failed, retyring request in X seconds"
