@@ -3,6 +3,9 @@ Frequently Asked Questions
 Please check here before submitting a new Issue.
 (I am working on updating this with all the Frequently Asked Questions, since the issues are getting difficult to manage.)
 
+##### The status indicator says "Possible Ban"
+Niantic now requires new accounts to accept the Terms of Use and catch a starter Pokemon before the API can be used to scan. Even if you've used your account before, you still need to catch the starter. Login to Pokemon GO with your new account, catch a Pokemon and put in a nickname, and your account should start working.
+
 ##### Google Maps has an error loading
 If you are getting an error saying "This page didn't load Google Maps correctly. See the JavaScript console for technical details" you likely need to enable the API:
 
