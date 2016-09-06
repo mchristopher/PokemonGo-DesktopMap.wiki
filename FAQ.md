@@ -41,6 +41,6 @@ After creating a new PTC account for use with this project (even if this is an a
 
 ##### What do the spawn point colors mean?
 The color of a spawn circle is based on its spawn time relative to the current time:
-* Default color is purple
-* At 5 minutes, spawn circles turn light blue and becomes darker until the spawn time
+* The default color is purple / grey.
+* At 5 minutes, spawn circles turn light blue and become darker until the spawn time
 * At spawn time, spawn circles turn green and change to red over the course of the active spawn
