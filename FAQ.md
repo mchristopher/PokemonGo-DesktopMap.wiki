@@ -38,3 +38,9 @@ Anti-Virus Programs scan files for specific 'strings' and if they match one of t
 Starting on the afternoon of August 8, it appears Niantic made a change on their end that returns a non compatible API response if the account you're using has not yet caught it's "starter" Pokemon.
 
 After creating a new PTC account for use with this project (even if this is an account you have been scanning with for a while), make sure to sign into this account via Pokemon GO, agree to the ToS, and then catch your first Pokemon. Scanning via this project will then resume as normal.
+
+##### What do the spawn point colors mean?
+The color of a spawn circle is based on its spawn time relative to the current time:
+* Default color is purple
+* At 5 minutes, spawn circles turn light blue and becomes darker until the spawn time
+* At spawn time, spawn circles turn green and change to red over the course of the active spawn
