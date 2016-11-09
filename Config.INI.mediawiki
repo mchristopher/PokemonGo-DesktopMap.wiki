@@ -5,7 +5,13 @@ For Windows the example config.ini.example can be found at: C:\Users\YourUserNam
 
 Open the example file with your text editor of choice, I recommend notepad++ as the file recommends.
 
-PokemonGo-DesktopMap has a configuration screen, but it doesn't have all the options available, so manually editing this text file is currently the only way to do so.  You'll want the lines I've made bigger
+PokemonGo-DesktopMap has a configuration screen, but it doesn't have all the options available, so manually editing this text file is currently the only way to do so. 
+
+The lines that control the gym and IV's, I'll include here, but they go in the configuration.ini file as below:
+
+gym-info: true       # enables detailed gym info collection (default false), this gives you pokemon in the gyms when you hover over gym
+
+encounter: true      # Set to true to start encounters to pull more info, like IVs or movesets. (default false) You see the moves and IV when hovering on pokemon, also enables use of the IV rating for notification
 
 ----
 <pre>
