@@ -1,7 +1,8 @@
 The configuration file can be used to show information about IV's/movesets of creatures, and to show detailed gym information.
 
 For Windows the example config.ini.example can be found at: C:\Users\YourUserName\AppData\Local\pokemon\app-0.4.1\resources\app\map\config\
-(Can someone insert OSX/Linux paths as well please)
+
+For OSX the example config.ini.example can be found by right-clicking the app file (the same file you use to launch the app) and selecting "Show Contents", then navigating within the contents to resources\app\map\config
 
 Open the example file with your text editor of choice, I recommend notepad++ as the file recommends.
 
